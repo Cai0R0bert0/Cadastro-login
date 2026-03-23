@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Cadastro</h2>
+        <form id="cadastroForm">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome">
+            <span class="erro" id="erroNome"></span>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email">
+            <span class="erro" id="erroEmail"></span>
+
+            <label for="telefone">Telefone:</label>
+            <input type="text" id="telefone" name="telefone">
+            <span class="erro" id="erroTelefone"></span>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha">
+            <span class="erro" id="erroSenha"></span>
+
+            <label for="confirmarSenha">Confirmar Senha:</label>
+            <input type="password" id="confirmarSenha" name="confirmarSenha">
+            <span class="erro" id="erroConfirmarSenha"></span>
+
+            <button type="submit">Cadastrar</button>
+            <button type="button" onclick="toggleSenha('senha')">Ver Senhas</button>
+        </form>
+        <p id="mensagemSucesso" class="sucesso"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

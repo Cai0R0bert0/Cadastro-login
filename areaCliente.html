@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Cliente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Bem-vindo!</h2>
+        <div id="dadosCliente" style="text-align: left; margin-bottom: 20px;">
+            <p><strong>Nome:</strong> <span id="infoNome"></span></p>
+            <p><strong>E-mail:</strong> <span id="infoEmail"></span></p>
+            <p><strong>Telefone:</strong> <span id="infoTelefone"></span></p>
+        </div>
+        <button id="logout">Sair</button>   
+    </div>
+
+    <script>
+        const usuario = JSON.parse(localStorage.getItem("usuarioLogado"));
+
+        if (!usuario) {
+            window.location.href = "areaCliente.html";
+        } else {
+            document.getElementById("infoNome").textContent = usuario.nome;
+            document.getElementById("infoEmail").textContent = usuario.email;
+            document.getElementById("infoTelefone").textContent = usuario.telefone;
+        }
+
+        document.getElementById("logout").addEventListener("click", function() {
+            localStorage.removeItem("usuarioLogado"); 
+            window.location.href = "areaCliente.html";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!--Versão do Documento HTML 5-->
+<!DOCTYPE html>
+<!--Define o idioma como português do Brasil-->
+<html lang="pt-BR>"
+</head>
+    <!--Define o codificador de caracteres-->
+    <meta charset="UTF-8">
+    <!--Define a Responsividade-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Título da aba do navegador-->
+    <title>Login</title>
+    <!--Referência ao arquivo do estilo CSS-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Div class para centralizar e estilizar o formulário de login-->
+    <div class="container">
+        <!--Cabeçalho do formulário-->
+        <h2>Login</h2>
+        <!--Cria o formulário-->
+        <form id="loginForm">
+            <!--Cria o rótulo do campo e-mail-->
+            <label for="email">E-mail</label>
+            <!--Cria o campo e-mail-->
+            <input type="email" id="email" name="email">
+            <!--Cria uma área para exibir o erro de e-mail-->
+            <span class="erro" id="erroEmail"></span>
+
+            <!--Cria o rótulo do campo senha-->
+            <label for="senha">Senha</label>
+            <!--Cria o campo senha-->
+            <input type="password" id="senha" name="senha">
+            <!--Cria uma área para exibir o erro de senha-->
+            <span class="erro" id="erroSenha"></span>
+
+            <!--Cria o botão para logar-->
+            <button type="submit">Entrar</button>
+        </form>
+
+        <!--Exibe a mensagem de erro no login-->
+        <p id="mensagemErro" class="erro"></p>
+        <!--Exibe a mensagem de sucesso ao logar-->
+        <p id="mensagemSucesso" class="sucesso"></p>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

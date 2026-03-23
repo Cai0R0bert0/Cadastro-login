@@ -1,0 +1,73 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.container{
+    background-color: antiquewhite;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(245, 208, 97, 0.851);
+    width: 300px;
+    text-align: center;
+}
+ h2{
+    margin-bottom: 20px;
+ }
+
+ input{
+    width: 75%;
+    padding: 3px;
+    margin: 5px 0;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+
+ }
+
+ button{
+    width: 40%;
+    padding: 5px;
+    background-color:burlywood;
+    color:snow;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+    cursor: pointer;
+ }
+ button:hover {
+    background-color: rgb(250, 205, 146);
+ }
+
+ .erro {
+    color:red;
+    font-size: 12px;
+    height: 1px;
+    display: block;
+ }
+
+ .sucesso{
+    color: green;
+    margin-top: 10px;
+ }
+
+ .password-container {
+   position: relative;
+   display: flex;
+   align-items: right;
+ }
+
+ .toggle-senha {
+   margin-left: 100px;
+   padding: 5px;
+   font-size: 12px;
+   background-color: blue;
+ }
+
+.toggle-senha:hover{
+   background-color: aquamarine;
+}
